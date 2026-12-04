@@ -1,5 +1,5 @@
 {
-  "release": "0.1.14",
+  "release": "0.1.15",
   "platform": "linux/amd64",
   "components": {
     "framework": {
@@ -8,7 +8,7 @@
     },
     "webui": {
       "repository": "Course-Flow-Lab/courseflow-webui",
-      "commit": "e95e5bceedb14687490cc61e5e94f11092b22d99"
+      "commit": "53c1fb6c9d47866450ef68ed8b0e90d8d2523438"
     },
     "zhs": {
       "repository": "Course-Flow-Lab/courseflow-zhs",
